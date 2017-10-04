@@ -1,10 +1,11 @@
-
+### MyAnimeEntry entry is not correct:
 <details>
-<summary>MyAnimeEntry entry is not correct: [click]</summary>
+<summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
-</details>
-<br/>
+</details>  
+
+### The Series uses an episode offset:
 <details>
-<summary>The Series uses an episode offset: [click]</summary>
+<summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
 </details>
