@@ -1,1 +1,1 @@
-Welcome to the KissAnimeList wiki!
+Welcome to the KissAnimeList Wiki!
