@@ -1,7 +1,7 @@
-* [MyAnimeEntry entry is not correct](#myanimeentry-entry-is-not-correct)
-* [The Series uses an episode offset](#the-series-uses-an-episode-offset)
+<!-- * [MyAnimeEntry entry is not correct](#myanimeentry-entry-is-not-correct)
+* [The Series uses an episode offset](#the-series-uses-an-episode-offset) 
 
-***
+*** -->
 
 
 ### MyAnimeEntry entry is not correct:
