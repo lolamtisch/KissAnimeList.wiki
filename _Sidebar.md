@@ -3,4 +3,8 @@
 
 [[Getting started]]
 
+[[Troubleshooting]]
+
+[[Support]]
+
 # Features
