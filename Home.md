@@ -70,7 +70,7 @@ gogoanime 134 / ~4000
 
 | Wrong MAL entry                          | Wrong offset                             |
 | ---------------------------------------- | ---------------------------------------- |
-| ![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif) | ![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif) |
+| [![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif)](https://i.imgur.com/j7B2e33.gifv) | [![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif)](https://i.imgur.com/VIPMdgp.gifv) |
 
 <br>
 
