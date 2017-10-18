@@ -1,1 +1,106 @@
-Welcome to the KissAnimeList Wiki!
+## **KissAnimeList** ![img](https://www.google.com/s2/favicons?domain=github.com)![img](https://www.google.com/s2/favicons?domain=discordapp.com)
+
+![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
+
+<br>
+
+#### **Supported Pages**
+
+| Anime                                    | Manga                                 |
+| ---------------------------------------- | ------------------------------------- |
+| [kissanime.ru](http://kissanime.ru)      | [kissmanga.com](http://kissmanga.com) |
+| [9anime.to](http://9anime.to)            |                                       |
+| [masterani.me](http://masterani.me)      |                                       |
+| [crunchyroll.com](http://crunchyroll.com) |                                       |
+| [gogoanime.tv/io](http://gogoanime.tv/io) |                                       |
+
+<br>
+
+#### **Auto-tracking**
+
+- auto-increment watched episodes/read chapters
+
+- Automatically adds beginning and finishing dates
+
+- Automatically manages rewatches (*MAL entry needs to be completed, and you must be on the episode#1/chapter#1 page*)
+
+<br>
+
+#### **MyAnimeList**
+
+![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/Myanimelist_sidebar.png)
+
+- Adds oneklick search links
+- Shows direct links using a Database.
+
+```
+Database: (28.09.2017)
+kissanime 4425 / ~7500
+kissmanga 2093 / ~12500
+masterani 856 / ~2500
+9anime 99% / ~7500
+crunchyroll 99% / ~1000
+gogoanime 134 / ~4000
+```
+
+![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)
+
+- Displays the last opened viewing page and a link to the next episode on your MAL Bookmarks page
+  (*This uses MAL's Tag System*)
+
+<br>
+
+#### **miniMAL**
+
+![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/miniMAL.png)
+
+- Shows a small overview of the anime/manga you currently have open, using data from MAL 
+- Has an optional "anime search"-function
+- Shows your "MyAnimeList Bookmark-list"
+- Contains the settings page
+
+<br>
+
+#### **Wrong Recognition**
+
+| Wrong MAL entry                          | Wrong offset                             |
+| ---------------------------------------- | ---------------------------------------- |
+| ![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif) | ![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif) |
+
+<br>
+
+#### **KissAnime exclusive feature**
+
+- MAL-Bookmarks
+
+![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/Bookmark_list.png)
+
+- add/remove bookmarks = plan to watch/dropped on MAL
+
+<br>
+
+#### **Important information**
+
+- Uses the login state of the browsers MAL session (*Log in credentials never needed*)
+- Should work with any Ajax episode loading user scripts (*[NoKissReload CAPTCHA SKIP\]*](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip))
+- **! The first time executing the script, it will ask you to allow a domain !**
+  - _This is because there are many google domains (.com .en .de ...) and I didn't add all of them_
+
+<br>
+
+#### **Usage**
+
+Just install the Script, and make sure that you are logged in on MyAnimeList.
+
+| **Tested with**                          | **Works on** (*Community feedback*)      | **Bookmarks not working on**             |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| Chrome: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | Vivaldi: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) [<u>v0.86.7 - 21.06.2017 - Steven Dino Windfeld</u>] | [Greasemonkey](https://addons.mozilla.org/de/firefox/addon/greasemonkey/) (Firefox) |
+| Firefox: [Tampermonkey](https://addons.mozilla.org/de/firefox/addon/tampermonkey/) |                                          |                                          |
+| Android: (*Only works on [Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox) with using the extension: [usi (User\|Unified Script Injector)](https://addons.mozilla.org/en-GB/android/addon/userunified-script-injector/)*) |                                          |                                          |
+
+<br>
+
+| **Bugs or Questions?**                   | **My other Scripts**                       | **Recommendations**                      |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| [Github](https://github.com/lolamtisch/KissAnimeList/issues) or [lolamtisch@gmail.com](mailto:lolamtisch@gmail.com) | [KissThumbnails](https://greasyfork.org/de/scripts/26297-kissthumbnails) | [Manga Loader](https://greasyfork.org/de/scripts/692-manga-loader) |
+|                                          | [NoKissReload - CAPTCHA SKIP](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip) | [KissAnime Auto Captcha](https://greasyfork.org/de/scripts/30964-kissanime-auto-captcha) |
