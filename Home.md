@@ -107,5 +107,5 @@ Just install the Script, and make sure that you are logged in on MyAnimeList.
 
 | **Bugs or Questions?**                   | **My other Scripts**                       | **Recommendations**                      |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| [[Report Issue|issues]] or [lolamtisch@gmail.com](mailto:lolamtisch@gmail.com) | [KissThumbnails](https://greasyfork.org/de/scripts/26297-kissthumbnails) | [Manga Loader](https://greasyfork.org/de/scripts/692-manga-loader) |
+| [Report Issue](https://github.com/lolamtisch/KissAnimeList/issues) or [lolamtisch@gmail.com](mailto:lolamtisch@gmail.com) | [KissThumbnails](https://greasyfork.org/de/scripts/26297-kissthumbnails) | [Manga Loader](https://greasyfork.org/de/scripts/692-manga-loader) |
 |                                          | [NoKissReload - CAPTCHA SKIP](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip) | [KissAnime Auto Captcha](https://greasyfork.org/de/scripts/30964-kissanime-auto-captcha) |
