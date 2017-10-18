@@ -13,11 +13,11 @@ ___
 
 | Anime                                    | Manga                                 |
 | ---------------------------------------- | ------------------------------------- |
-| [kissanime.ru](http://kissanime.ru)      | [kissmanga.com](http://kissmanga.com) |
-| [9anime.to](http://9anime.to)            |                                       |
-| [masterani.me](http://masterani.me)      |                                       |
-| [crunchyroll.com](http://crunchyroll.com) |                                       |
-| [gogoanime.tv/io](http://gogoanime.tv/io) |                                       |
+| ![KissAnime](https://i.imgur.com/MAC8he1.png "KissAnime") [kissanime.ru](http://kissanime.ru)      | ![KissManga](https://i.imgur.com/3JMsEwC.png "KissManga") [kissmanga.com](http://kissmanga.com) |
+| ![9anime](https://i.imgur.com/wV0X6xi.png "9anime") [9anime.to](http://9anime.to)            |                                       |
+| ![MasterAni.me](https://i.imgur.com/lZi96x1.png "MasterAni.me") [masterani.me](http://masterani.me)      |                                       |
+| ![CrunchyRoll](https://i.imgur.com/wmHJXyV.png "CrunchyRoll") [crunchyroll.com](http://crunchyroll.com) |                                       |
+| ![GoGoAnime](https://i.imgur.com/0vm8QhC.png "GoGoAnime") [gogoanime.tv/io](http://gogoanime.tv/io) |                                       |
 
 <br>
 
