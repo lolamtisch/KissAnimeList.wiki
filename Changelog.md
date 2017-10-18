@@ -1,5 +1,3 @@
-Kissanimelist: 
-
 ### v0.86
 
     - 9anime Support
