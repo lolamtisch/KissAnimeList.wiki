@@ -2,8 +2,11 @@
 ___
 ## ***CURRENTLY UNDER CONSTRUCTION***
 ___
-
 ## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)[![Discord](https://www.google.com/s2/favicons?domain=discordapp.com "Discord")](https://discord.gg/cTH4yaw)
+
+[![KissAnimeList](https://i.imgur.com/MKEZ4fg.png "KissAnimeList")](https://greasyfork.org/scripts/27564-kissanimelist/code/KissAnimeList.user.js)
+
+___
 
 ![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
 
@@ -95,7 +98,8 @@ gogoanime 134 / ~4000
 
 #### **Usage**
 
-Just install the Script, and make sure that you are logged in on MyAnimeList.
+Just install the Script, and make sure that you are logged in on MyAnimeList.  
+
 
 | **Tested with**                          | **Works on** (*Community feedback*)      | **Bookmarks not working on**             |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
@@ -104,13 +108,6 @@ Just install the Script, and make sure that you are logged in on MyAnimeList.
 | Android: (*Only works on [Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox) with using the extension: [usi (User\|Unified Script Injector)](https://addons.mozilla.org/en-GB/android/addon/userunified-script-injector/)*) |                                          |                                          |
 
 <br>
-
-
-
-
-
-
-
 
 | **Bugs or Questions?**                   | **My other Scripts**                     | **Recommendations**                      |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
