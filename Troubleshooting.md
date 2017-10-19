@@ -15,3 +15,6 @@
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
 </details>
+
+### Updating fails  
+Remove it from Mal and readd it.
