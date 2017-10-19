@@ -4,10 +4,6 @@ ___
 ___
 ## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)[![Discord](https://www.google.com/s2/favicons?domain=discordapp.com "Discord")](https://discord.gg/cTH4yaw)
 
-[![KissAnimeList](https://i.imgur.com/MKEZ4fg.png "KissAnimeList")](https://greasyfork.org/scripts/27564-kissanimelist/code/KissAnimeList.user.js)
-
-___
-
 ![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
 
 <br>
