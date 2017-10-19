@@ -17,4 +17,4 @@
 </details>
 
 ### Updating fails  
-Remove it from Mal and readd it.
+Data could be corrupt throw other sync utilities. Please remove it from Mal and re add it. 
