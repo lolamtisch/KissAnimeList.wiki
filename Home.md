@@ -2,7 +2,8 @@
 ___
 ## ***CURRENTLY UNDER CONSTRUCTION***
 ___
-## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)[![Discord](https://www.google.com/s2/favicons?domain=discordapp.com "Discord")](https://discord.gg/cTH4yaw)
+## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)
+[![Discord](https://discordapp.com/api/guilds/358599430502481920/widget.png)](https://discord.gg/cTH4yaw)
 
 ![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
 
