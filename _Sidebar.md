@@ -5,8 +5,6 @@
 
 [[Compatibility]]
 
-[[Features]]
-
 [[Troubleshooting]]
 
 [[Support]]
