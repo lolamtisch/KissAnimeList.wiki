@@ -15,6 +15,8 @@
 
 [[miniMAL]]
 
+[[KissAnime Improved Bookmarks]]
+
 # ETC
 
 [[Changelog]]
