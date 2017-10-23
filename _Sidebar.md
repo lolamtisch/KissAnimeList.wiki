@@ -13,6 +13,8 @@
 
 # Features
 
+[[miniMAL]]
+
 # ETC
 
 [[Changelog]]
