@@ -15,7 +15,7 @@
 
 [[miniMAL]]
 
-[[KissAnime Improved Bookmarks]]
+[[KissAnime - Improved Bookmarks]]
 
 # ETC
 
