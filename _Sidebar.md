@@ -15,6 +15,8 @@
 
 [[miniMAL]]
 
+[[Auto tracking]]
+
 [[KissAnime - Improved Bookmarks]]
 
 # ETC
