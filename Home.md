@@ -42,9 +42,9 @@ Integrates MyAnimeList into diverse sites, with auto episode tracking.
 
 - Adds one-click search links for the [supported websites](#anchor-link)
 - Shows direct links using a [[Database]].
+![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)
 - Displays the last opened viewing page and a link to the next episode on your MAL Bookmarks page
   (*This uses MAL's Tag System*)
-![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)
 
 <br>
 
