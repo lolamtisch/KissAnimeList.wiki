@@ -16,7 +16,7 @@ Integrates MyAnimeList into diverse sites, with auto episode tracking.
 
 | Anime                                    | Manga                                 |
 | ---------------------------------------- | ------------------------------------- |
-| [![KissAnime](https://i.imgur.com/MAC8he1.png "KissAnime")](http://kissanime.ru) [kissanime.ru](http://kissanime.ru)      | [![KissManga](https://i.imgur.com/3JMsEwC.png "KissManga")](http://kissmanga.com) [kissmanga.com](http://kissmanga.com) |
+| [![KissAnime](https://i.imgur.com/JI1b4Tp.png "KissAnime")](http://kissanime.ru) [kissanime.ru](http://kissanime.ru)      | [![KissManga](https://i.imgur.com/3JMsEwC.png "KissManga")](http://kissmanga.com) [kissmanga.com](http://kissmanga.com) |
 | [![9anime](https://i.imgur.com/wV0X6xi.png "9anime")](http://9anime.to)  [9anime.to](http://9anime.to)            |                                       |
 | [![MasterAni.me](https://i.imgur.com/lZi96x1.png "MasterAni.me")](http://masterani.me)  [masterani.me](http://masterani.me)      |                                       |
 | [![CrunchyRoll](https://i.imgur.com/wmHJXyV.png "CrunchyRoll")](http://crunchyroll.com) [crunchyroll.com](http://crunchyroll.com) |                                       |
