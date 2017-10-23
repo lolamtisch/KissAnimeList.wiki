@@ -72,7 +72,7 @@ Integrates MyAnimeList into diverse sites, with auto episode tracking.
 #### **Important information**
 
 - Uses the login state of the browsers MAL session (*Log in credentials never needed*)
-- Should work with any Ajax episode loading user scripts (*[NoKissReload CAPTCHA SKIP\]*](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip))
+- Should work with any Ajax episode loading userscripts, like [NoKissReload CAPTCHA SKIP](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip) for instance.
 - **! The first time executing the script, it will ask you to allow a domain !**
   - _This is because there are many google domains (.com .en .de ...) and I didn't add all of them_
 
