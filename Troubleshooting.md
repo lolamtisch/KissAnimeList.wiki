@@ -16,5 +16,5 @@
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
 </details>
 
-### Updating fails  
-Data could be corrupt throw other sync utilities. Please remove it from Mal and re add it. 
+### Updating myanimelist entry fails  
+Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
