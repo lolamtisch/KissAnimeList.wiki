@@ -6,6 +6,8 @@ ___
 ## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)
 [![Discord](https://discordapp.com/api/guilds/358599430502481920/widget.png)](https://discord.gg/cTH4yaw)
 
+Integrates MyAnimeList into diverse sites, with auto episode tracking.
+
 ![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
 
 <br>
@@ -39,17 +41,7 @@ ___
 ![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/Myanimelist_sidebar.png)
 
 - Adds one-click search links for the [supported websites](#anchor-link)
-- Shows direct links using a Database.
-
-```
-Database: (28.09.2017)
-kissanime 4425 / ~7500
-kissmanga 2093 / ~12500
-masterani 856 / ~2500
-9anime 99% / ~7500
-crunchyroll 99% / ~1000
-gogoanime 134 / ~4000
-```
+- Shows direct links using a [[Database]].
 
 ![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)
 
