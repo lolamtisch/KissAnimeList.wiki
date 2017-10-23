@@ -3,7 +3,7 @@ ___
 ## ***CURRENTLY UNDER CONSTRUCTION***
 ___
 
-## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)
+## **KissAnimeList** [![Greasyfork](https://www.google.com/s2/favicons?domain=greasyfork.org "Greasyfork")](https://greasyfork.org/en/scripts/27564-kissanimelist)
 [![Discord](https://discordapp.com/api/guilds/358599430502481920/widget.png)](https://discord.gg/cTH4yaw)
 
 Integrates MyAnimeList into diverse sites, with auto episode tracking.
