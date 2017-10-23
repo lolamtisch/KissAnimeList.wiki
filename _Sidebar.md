@@ -19,6 +19,8 @@
 
 [[KissAnime - Improved Bookmarks]]
 
+[[MAL - Links to titles on supported sites]]
+
 # ETC
 
 [[Changelog]]
