@@ -3,6 +3,8 @@
 
 [[Getting started]]
 
+[[Compatibility]]
+
 [[Troubleshooting]]
 
 [[Support]]
