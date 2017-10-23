@@ -2,6 +2,7 @@
 ___
 ## ***CURRENTLY UNDER CONSTRUCTION***
 ___
+
 ## **KissAnimeList** [![GitHub](https://www.google.com/s2/favicons?domain=github.com "GitHub")](https://github.com/lolamtisch/KissAnimeList)
 [![Discord](https://discordapp.com/api/guilds/358599430502481920/widget.png)](https://discord.gg/cTH4yaw)
 
@@ -9,7 +10,7 @@ ___
 
 <br>
 
-#### **Supported Pages**
+#### **Supported Pages** <a id="anchor-link"></a>
 
 | Anime                                    | Manga                                 |
 | ---------------------------------------- | ------------------------------------- |
@@ -23,11 +24,13 @@ ___
 
 #### **Auto-tracking**
 
-- auto-increment watched episodes/read chapters
+- Auto-increment watched episodes/read chapters
 
 - Automatically adds beginning and finishing dates
 
-- Automatically manages rewatches (*MAL entry needs to be completed, and you must be on the episode#1/chapter#1 page*)
+- Automatically manages rewatches/rereads
+  - MAL entry needs to be set to completed, prior to starting the rewatch/reread
+  - You must be on the 1st episode/chapter of the anime/manga
 
 <br>
 
@@ -35,7 +38,7 @@ ___
 
 ![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/Myanimelist_sidebar.png)
 
-- Adds oneklick search links
+- Adds one-click search links for the [supported websites](#anchor-link)
 - Shows direct links using a Database.
 
 ```
@@ -66,14 +69,6 @@ gogoanime 134 / ~4000
 
 <br>
 
-#### **Wrong Recognition**
-
-| Wrong MAL entry                          | Wrong offset                             |
-| ---------------------------------------- | ---------------------------------------- |
-| [![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif)](https://i.imgur.com/j7B2e33.gifv) | [![](https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif)](https://i.imgur.com/VIPMdgp.gifv) |
-
-<br>
-
 #### **KissAnime exclusive feature**
 
 - MAL-Bookmarks
@@ -98,16 +93,3 @@ gogoanime 134 / ~4000
 Just install the Script, and make sure that you are logged in on MyAnimeList.  
 
 
-| **Tested with**                          | **Works on** (*Community feedback*)      | **Bookmarks not working on**             |
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Chrome: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) | Vivaldi: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) [<u>v0.86.7 - 21.06.2017 - Steven Dino Windfeld</u>] | Firefox: [Greasemonkey](https://addons.mozilla.org/de/firefox/addon/greasemonkey/) |
-| Firefox: [Tampermonkey](https://addons.mozilla.org/de/firefox/addon/tampermonkey/) |                                          |                                          |
-| Android: (*Only works on [Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox) with using the extension: [usi (User\|Unified Script Injector)](https://addons.mozilla.org/en-GB/android/addon/userunified-script-injector/)*) |                                          |                                          |
-
-<br>
-
-| **Bugs or Questions?**                   | **My other Scripts**                     | **Recommendations**                      |
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| [Report Issue](https://github.com/lolamtisch/KissAnimeList/issues) or [lolamtisch@gmail.com](mailto:lolamtisch@gmail.com) | [KissThumbnails](https://greasyfork.org/de/scripts/26297-kissthumbnails) <br> [![KissThumbnails](https://i.imgur.com/B3wgPMc.png "KissThumbnails")](https://greasyfork.org/scripts/26297-kissthumbnails/code/KissThumbnails.user.js) | [Manga Loader](https://greasyfork.org/de/scripts/692-manga-loader) <br> [![Manga Loader](https://i.imgur.com/B3wgPMc.png "Manga Loader")](https://greasyfork.org/scripts/692-manga-loader/code/Manga%20Loader.user.js) |
-|  | [NoKissReload - CAPTCHA SKIP](https://greasyfork.org/en/scripts/27780-nokissreload-captcha-skip) <br> [![NoKissReload - CAPTCHA SKIP](https://i.imgur.com/B3wgPMc.png "NoKissReload - CAPTCHA SKIP")](https://greasyfork.org/scripts/27780-nokissreload-captcha-skip/code/NoKissReload%20%5BCAPTCHA%20SKIP%5D.user.js) | [KissAnime Auto Captcha](https://greasyfork.org/de/scripts/30964-kissanime-auto-captcha) <br> [![KissAnime Auto Captcha](https://i.imgur.com/B3wgPMc.png "KissAnime Auto Captcha")](https://greasyfork.org/scripts/30964-kissanime-auto-captcha/code/KissAnime%20Auto%20Captcha.user.js) |
-|  | [Intro skipper](https://greasyfork.org/en/scripts/33779-intro-skipper) <br> [![Intro skipper](https://i.imgur.com/B3wgPMc.png "Intro skipper")](https://greasyfork.org/scripts/33779-intro-skipper/code/Intro%20skipper.user.js) |  |
