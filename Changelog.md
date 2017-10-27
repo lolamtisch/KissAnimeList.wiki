@@ -45,3 +45,7 @@
     - Added miniMAL to MyAnimeList
     - Changed the 'Add to Mal'-message, to a non-blocking message
     - Fixed database structure
+
+### v0.90.1
+
+    - Several bug fixes
