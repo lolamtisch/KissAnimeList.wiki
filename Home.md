@@ -6,7 +6,7 @@ ___
 ## **KissAnimeList** [![Greasyfork](https://www.google.com/s2/favicons?domain=greasyfork.org "Greasyfork")](https://greasyfork.org/en/scripts/27564-kissanimelist)
 [![Discord](https://discordapp.com/api/guilds/358599430502481920/widget.png)](https://discord.gg/cTH4yaw)
 
-Integrates MyAnimeList into diverse sites, with auto episode tracking.
+Integrates MyAnimeList into various sites, with auto episode tracking.
 
 ![](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/overview.png)
 
