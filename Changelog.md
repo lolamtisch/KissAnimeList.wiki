@@ -48,4 +48,11 @@
 
 ### v0.90.1
 
-    - Several bug fixes
+    - Minor bug fixes
+
+### v0.90.1
+
+    - Added support for 9anime.is and 9anime.ru
+    - Encode urls in Mal tags
+    - Added Progressbar to miniMAL bookmarks
+    - Minor bug fixes
