@@ -50,7 +50,7 @@
 
     - Minor bug fixes
 
-### v0.90.1
+### v0.90.2
 
     - Added support for 9anime.is and 9anime.ru
     - Encode urls in Mal tags
