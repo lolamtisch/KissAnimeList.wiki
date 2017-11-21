@@ -7,7 +7,7 @@
 
 [[Support]]
 
-[[Special thanks]]
+<!--[[Special thanks]]-->
 
 <!--# Features
 
