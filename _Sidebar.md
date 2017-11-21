@@ -9,7 +9,7 @@
 
 [[Special thanks]]
 
-# Features
+<!--# Features
 
 [[miniMAL]]
 
@@ -17,7 +17,7 @@
 
 [[KissAnime - Improved Bookmarks]]
 
-[[MAL - Links to titles on supported sites]]
+[[MAL - Links to titles on supported sites]]-->
 
 # ETC
 
