@@ -11,6 +11,8 @@
 
 <!--# Features
 
+[[MAL animelist]]
+
 [[miniMAL]]
 
 [[Auto tracking]]
