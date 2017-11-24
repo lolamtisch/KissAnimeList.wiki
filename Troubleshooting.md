@@ -18,3 +18,6 @@
 
 ### Updating myanimelist entry fails  
 Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
+
+### Firefox can´t use MAL session
+Revert the option `network.cookie.cookieBehavior` on the page `about:config` back to default [0]
