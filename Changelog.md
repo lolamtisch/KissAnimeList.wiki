@@ -1,3 +1,25 @@
+### v0.91.1  
+
+[Fixed]  
+
+    - KAL now works with 9anime's new layout.
+
+### v0.91.0  
+[Added]  
+  
+    - Feature: Thumbnails on MAL have been enlarged, with added resizing options.
+    - Feature: "Move out of the way"-feature, which moves the video when miniMAL is opened.
+    - Feature: "Continue watching"-links has been added to both the Overview-tab in miniMAL, and to the details-tab on MAL.
+    - Info-bubbles has been added to the settings tab in miniMAL.
+
+[Changed]  
+
+    - Updated the miniMAL styling.
+
+[Fixed]  
+
+    - miniMAL-button didn't always appear.
+
 ### v0.90.2
 
     - Added support for 9anime.is and 9anime.ru
