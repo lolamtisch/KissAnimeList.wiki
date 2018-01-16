@@ -2,13 +2,12 @@
 
 [Added]
 
-`- Support for 9anime.ch`
+    - Support for 9anime.ch
 
 [Fixed]
 
-`- "MAL thumbnails" and "Episode Hoverinfo" not working in Opera.`
-
-`- The miniMAL-button was appearing for anime's without a MAL-url.`
+    - "MAL thumbnails" and "Episode Hoverinfo" not working in Opera.
+    - The miniMAL-button was appearing for anime's without a MAL-url.
 
 ___
 
@@ -16,16 +15,14 @@ ___
 
 [Fixed]
 
-`- Improved title recognition on 9anime & MasterAnime`
-
+    - Improved title recognition on 9anime & MasterAnime
 ___
 
 ### v0.91.2
 
 [Fixed]
 
-`- New database-structure for 9anime urls`
-
+    - New database-structure for 9anime urls
 ___
 
 ### v0.91.1  
