@@ -3,7 +3,7 @@
 
 Some of the main features present in **KAL**, *besides syncing your progress*, is:
 - miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
-- When visiting the MAL-page for an anime/manga, you will have directly links to the supported sites in your left sidebar.
+- When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
 - You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
 
 **Showcasing some of the above-mentioned features**
