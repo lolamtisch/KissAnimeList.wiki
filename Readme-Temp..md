@@ -1,17 +1,33 @@
-___
-CURRENTLY UNDER CONSTRUCTION
-___
-## Features on your animelist on MyAnimeList
-### Continue watching
-![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)  
-Adds a direct links to the last opened streaming page and the next episode.  
-This is archived throw saving an encode link into the tags of MyAnimeList, so it is not tied to one Device.
+# KissAnimeList
+**K**iss**A**nime**L**ist is a powerful userscript, which enables automatic episode tracking between MyAnimeList and multiple anime streaming websites.
 
-### Check episode release
-![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
-When opening your animelist it will beginn to check if a new episodes are released since last execution.
-If a new episode got released the entry will recive a red border and will stay between page reloads until the entry is clicked.
+Some of the main features present in **KAL**, *besides syncing your progress*, is:
+- miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
+- When visiting the MAL-page for an anime/manga, you will have directly links to the supported sites in your left sidebar.
+- You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
 
-**Use a Custom Theme?**  
-![img](https://cdn.discordapp.com/attachments/367335377461313536/385474419830554627/unknown.png)  
-You can style the `<div class="newEp">` to let it fit in with your custom animelist theme. Just make sure you deactivate the border in miniMAL.
+**Showcasing some of the above-mentioned features**
+![alt tag](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/MAL_details_features_overview.png)
+
+___
+
+#### **Supported Pages** <a id="anchor-link"></a>
+
+| Anime                                    | Manga                                    |
+| ---------------------------------------- | ---------------------------------------- |
+| [![KissAnime](https://www.google.com/s2/favicons?domain=kissanime.ru "KissAnime")](http://kissanime.ru) [kissanime.ru](http://kissanime.ru) | [![KissManga](https://www.google.com/s2/favicons?domain=kissmanga.com "KissManga")](http://kissmanga.com) [kissmanga.com](http://kissmanga.com) |
+| [![9anime](https://www.google.com/s2/favicons?domain=9anime.to "9anime")](http://9anime.to)  [9anime.to](http://9anime.to) |                                          |
+| [![MasterAni.me](https://www.google.com/s2/favicons?domain=masterani.me "MasterAni.me")](http://masterani.me)  [masterani.me](http://masterani.me) |                                          |
+| [![CrunchyRoll](https://www.google.com/s2/favicons?domain=crunchyroll.com "CrunchyRoll")](http://crunchyroll.com) [crunchyroll.com](http://crunchyroll.com) |                                          |
+| [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |                                          |
+
+
+
+
+[[Additional info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
+
+
+
+
+[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)
+
