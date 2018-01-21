@@ -18,5 +18,5 @@ Syncs Kissanime with Myanimelist
 
 https://greasyfork.org/en/scripts/27564-kissanimelist
 
-
+[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)
 
