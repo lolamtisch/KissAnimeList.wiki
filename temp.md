@@ -12,12 +12,10 @@ Integrates MyAnimeList into various sites, with auto episode tracking.
 | [![CrunchyRoll](https://www.google.com/s2/favicons?domain=crunchyroll.com "CrunchyRoll")](http://crunchyroll.com) [crunchyroll.com](http://crunchyroll.com) |                                       |
 | [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |          
 
-[[more info and download]](123)
-
-Syncs Kissanime with Myanimelist  
+[[more info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
 
 
-https://greasyfork.org/en/scripts/27564-kissanimelist
+
 
 [![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)
 
