@@ -1,3 +1,5 @@
+
+[![img](https://img.shields.io/badge/Download-Greasyfork-brightgreen.svg?style=flat-square)](https://greasyfork.org/en/scripts/27564-kissanimelist)
 [![img](https://img.shields.io/discord/358599430502481920.svg?style=flat-square&logo=discord&label=Chat%20%2F%20Support)](https://discordapp.com/invite/cTH4yaw)
 [![img](https://img.shields.io/github/issues/lolamtisch/KissAnimeList.svg?style=flat-square)](https://github.com/lolamtisch/KissAnimeList/issues)
 ![img](https://img.shields.io/github/last-commit/lolamtisch/KissAnimeList.svg?style=flat-square)
