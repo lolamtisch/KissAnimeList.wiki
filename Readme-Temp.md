@@ -18,9 +18,9 @@
 | [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |                                          |
 
 
+## What more can it do?
 
-
-Some of the main features present in **KAL**, *besides syncing your progress*, is:
+<!--Some of the main features present in **KAL**, *besides syncing your progress*, is:-->
 - miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
 - When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
 - You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
