@@ -5,6 +5,19 @@
 # KissAnimeList
 **K**iss**A**nime**L**ist is a powerful userscript, which enables automatic episode tracking between MyAnimeList and multiple anime streaming websites.
 
+#### **Supported Pages** <a id="anchor-link"></a>
+
+| Anime                                    | Manga                                    |
+| ---------------------------------------- | ---------------------------------------- |
+| [![KissAnime](https://www.google.com/s2/favicons?domain=kissanime.ru "KissAnime")](http://kissanime.ru) [kissanime.ru](http://kissanime.ru) | [![KissManga](https://www.google.com/s2/favicons?domain=kissmanga.com "KissManga")](http://kissmanga.com) [kissmanga.com](http://kissmanga.com) |
+| [![9anime](https://www.google.com/s2/favicons?domain=9anime.to "9anime")](http://9anime.to)  [9anime.to](http://9anime.to) |                                          |
+| [![MasterAni.me](https://www.google.com/s2/favicons?domain=masterani.me "MasterAni.me")](http://masterani.me)  [masterani.me](http://masterani.me) |                                          |
+| [![CrunchyRoll](https://www.google.com/s2/favicons?domain=crunchyroll.com "CrunchyRoll")](http://crunchyroll.com) [crunchyroll.com](http://crunchyroll.com) |                                          |
+| [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |                                          |
+
+
+
+
 Some of the main features present in **KAL**, *besides syncing your progress*, is:
 - miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
 - When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
@@ -15,15 +28,7 @@ Some of the main features present in **KAL**, *besides syncing your progress*, i
 
 ___
 
-#### **Supported Pages** <a id="anchor-link"></a>
 
-| Anime                                    | Manga                                    |
-| ---------------------------------------- | ---------------------------------------- |
-| [![KissAnime](https://www.google.com/s2/favicons?domain=kissanime.ru "KissAnime")](http://kissanime.ru) [kissanime.ru](http://kissanime.ru) | [![KissManga](https://www.google.com/s2/favicons?domain=kissmanga.com "KissManga")](http://kissmanga.com) [kissmanga.com](http://kissmanga.com) |
-| [![9anime](https://www.google.com/s2/favicons?domain=9anime.to "9anime")](http://9anime.to)  [9anime.to](http://9anime.to) |                                          |
-| [![MasterAni.me](https://www.google.com/s2/favicons?domain=masterani.me "MasterAni.me")](http://masterani.me)  [masterani.me](http://masterani.me) |                                          |
-| [![CrunchyRoll](https://www.google.com/s2/favicons?domain=crunchyroll.com "CrunchyRoll")](http://crunchyroll.com) [crunchyroll.com](http://crunchyroll.com) |                                          |
-| [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |                                          |
 
 
 
