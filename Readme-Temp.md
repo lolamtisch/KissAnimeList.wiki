@@ -1,3 +1,5 @@
+https://img.shields.io/discord/358599430502481920.svg
+[![img](https://img.shields.io/discord/358599430502481920.svg)](https://discordapp.com/invite/cTH4yaw)
 # KissAnimeList
 **K**iss**A**nime**L**ist is a powerful userscript, which enables automatic episode tracking between MyAnimeList and multiple anime streaming websites.
 
