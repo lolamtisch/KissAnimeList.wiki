@@ -25,20 +25,21 @@
 - When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
 - You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
 
-**Showcasing some of the above-mentioned features**
+<!--**Showcasing some of the above-mentioned features**-->
+___  
 ![alt tag](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/MAL_details_features_overview.png)
 
-___
 
 
 
 
 
 
-[[Additional info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
+
+<!--[[Additional info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
 
 
 
 
-[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)
+[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)-->
 
