@@ -1,15 +1,11 @@
+
+[![img](https://img.shields.io/badge/Download-Greasyfork-brightgreen.svg?style=flat-square)](https://greasyfork.org/en/scripts/27564-kissanimelist)
+[![img](https://img.shields.io/discord/358599430502481920.svg?style=flat-square&logo=discord&label=Chat%20%2F%20Support)](https://discordapp.com/invite/cTH4yaw)
+[![img](https://img.shields.io/github/issues/lolamtisch/KissAnimeList.svg?style=flat-square)](https://github.com/lolamtisch/KissAnimeList/issues)
+<!--![img](https://img.shields.io/github/last-commit/lolamtisch/KissAnimeList.svg?style=flat-square)-->
+
 # KissAnimeList
 **K**iss**A**nime**L**ist is a powerful userscript, which enables automatic episode tracking between MyAnimeList and multiple anime streaming websites.
-
-Some of the main features present in **KAL**, *besides syncing your progress*, is:
-- miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
-- When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
-- You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
-
-**Showcasing some of the above-mentioned features**
-![alt tag](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/MAL_details_features_overview.png)
-
-___
 
 #### **Supported Pages** <a id="anchor-link"></a>
 
@@ -22,12 +18,28 @@ ___
 | [![GoGoAnime](https://www.google.com/s2/favicons?domain=gogoanime.tv/io "GoGoAnime")](http://gogoanime.tv/io) [gogoanime.tv/io](http://gogoanime.tv/io) |                                          |
 
 
+## What more can it do?
+
+<!--Some of the main features present in **KAL**, *besides syncing your progress*, is:-->
+- miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
+- When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
+- You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
+
+<!--**Showcasing some of the above-mentioned features**-->
+___  
+![alt tag](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/MAL_details_features_overview.png)
 
 
-[[Additional info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
 
 
 
 
-[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)
+
+
+<!--[[Additional info and download]](https://greasyfork.org/en/scripts/27564-kissanimelist)
+
+
+
+
+[![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)-->
 

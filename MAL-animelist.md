@@ -9,8 +9,7 @@ This is archived throw saving an encode link into the tags of MyAnimeList, so it
 
 ### Check episode release
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
-When opening your animelist it will beginn to check if a new episodes are released since last execution.
-If a new episode got released the entry will recive a red border and will stay between page reloads until the entry is clicked.
+When you open your animelist it will show you if new episodes have been released since last time. When a new episode gets released the anime will recieve a red border and notify you and the notification will stay until it is clicked.
 
 **Use a Custom Theme?**  
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474419830554627/unknown.png)  
