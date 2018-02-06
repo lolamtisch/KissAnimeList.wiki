@@ -37,7 +37,9 @@ Easylist has added a rule for 9anime.is which blocks you from opening MAL-links 
 <details>
 <summary>[Affected button in miniMAL]</summary>
 <img src='https://i.imgur.com/DXMeXEG.png'>
-</details>
+</details>  
+
+.
 
 **You can fix this in two ways.**
 
