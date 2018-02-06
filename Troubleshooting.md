@@ -4,27 +4,40 @@
 *** -->
 
 
+<!-- * [MyAnimeEntry entry is not correct](#myanimeentry-entry-is-not-correct)
+* [The Series uses an episode offset](#the-series-uses-an-episode-offset) 
+
+*** -->
+
+
 ### MyAnimeEntry entry is not correct:
 <details>
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
 </details>  
 
+___
 ### The Series uses an episode offset:
 <details>
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
 </details>
 
+___
 ### Updating myanimelist entry fails  
 Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
 
+___
 ### Firefox can't use MAL session
 Revert the option `network.cookie.cookieBehavior` on the page `about:config` back to default [0]
 
+___
 ### Cannot open MAL-links from miniMAL on 9anime
 Easylist has added a rule for 9anime.is which blocks you from opening MAL-links from miniMAL.
-![miniMAL MAL-link](https://i.imgur.com/DXMeXEG.png)
+<details>
+<summary>[Affected button in miniMAL]</summary>
+<img src='https://i.imgur.com/DXMeXEG.png'>
+</details>
 
 **You can fix this in two ways.**
 
