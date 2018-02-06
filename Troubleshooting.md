@@ -39,28 +39,34 @@ Easylist has added a rule for 9anime.is which blocks you from opening MAL-links 
 <img src='https://i.imgur.com/DXMeXEG.png'>
 </details>  
 
-.
+___  
 
 **You can fix this in two ways.**
 
+**From the "uBlock Origin" or "Nano Adblocker" logger**
+1. Open miniMAL.  
+2. Open the logger as indicated in the first screenshot.  
+3. Click on the MAL link in miniMAL.  
+4. In the logger, you should now see an entry similar to the one in the second screenshot. Click the indicated area for that entry.  
+5. Select `*` from the context menu. *Task.1 in the third screenshot.*  
+6. Next to `https://myanimelist.net/anime/` click the area, which turns green on mouseover. *Task.2 from the third screenshot.*  
+7. Click the lock-icon to save the rule. *Task.3 from the third screenshot.*  
 <details>
-<summary>[From the "uBlock Origin" or "Nano Adblocker" logger]</summary>
-1. Open miniMAL.
-2. Open the logger as indicated in the first screenshot.
-3. Click on the MAL link in miniMAL.
-4. In the logger, you should now see an entry similar to the one in the second screenshot. Click the indicated area for that entry.
-5. Select `*` from the context menu. *Task.1 in the third screenshot.*
-6. Next to `https://myanimelist.net/anime/` click the area, which turns green on mouseover. *Task.2 from the third screenshot.*
-7. Click the lock-icon to save the rule. *Task.3 from the third screenshot.*
-<img src='https://i.imgur.com/PMU2t2r.png'>
-<img src='https://i.imgur.com/WqOeVF3.png'>
+<summary>[Screenshots]</summary>
+<img src='https://i.imgur.com/PMU2t2r.png'>  
+<img src='https://i.imgur.com/WqOeVF3.png'>  
 <img src='https://i.imgur.com/tcqPLrj.png'>
 </details>  
 
+___  
+
+**From the "uBlock Origin" or "Nano Adblocker" settings tab: "My rules"**
+1. Click **Edit**  
+2. Add `* https://myanimelist.net/anime/ popup allow` to the temporary rules.  
+3. Click **Commit**  
 <details>
-<summary>[From the "uBlock Origin" or "Nano Adblocker" settings tab: "My rules"]</summary>
-1. Click **Edit**
-2. Add `* https://myanimelist.net/anime/ popup allow` to the temporary rules.
-3. Click **Commit**
+<summary>[Screenshot]</summary>
 <img src='https://i.imgur.com/o9PZafm.png'>
 </details>
+
+___
