@@ -1,15 +1,14 @@
 ___
 CURRENTLY UNDER CONSTRUCTION
 ___
-## Features on your animelist on MyAnimeList
-### Continue watching
+## Continue watching
 ![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)  
 > Currently only supports anime  
 
 Adds a direct links to the last opened streaming page and the next episode.  
 This is archived throw saving an encode link into the tags of MyAnimeList, so it is not tied to one Device.
 
-### Check episode release
+## Check episode release
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
 > Currently only supports anime  
 
@@ -19,7 +18,7 @@ When you open your animelist it will show you if new episodes have been released
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474419830554627/unknown.png)  
 You can style the `<div class="newEp">` to let it fit in with your custom animelist theme. Just make sure you deactivate the border in miniMAL.
 
-### Episode Prediction
+## Episode Prediction
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/412934047057313792/unknown.png) 
 > Currently only supports anime  
 
