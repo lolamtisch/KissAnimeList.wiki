@@ -44,10 +44,9 @@ Revert the option `network.cookie.cookieBehavior` on the page `about:config` bac
 <summary>[click]</summary>  
 
 Easylist has added a rule for 9anime.is which blocks you from opening MAL-links from miniMAL.
-<details>
-<summary>[Affected button in miniMAL]</summary>
+
 <img src='https://i.imgur.com/DXMeXEG.png'>
-</details>  
+
 
 ___  
 
