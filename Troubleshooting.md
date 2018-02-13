@@ -16,23 +16,33 @@
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/Wrong%20recognition.gif'>
 </details>  
 
-___
+
 ### The Series uses an episode offset:
 <details>
 <summary>[click]</summary>
 <img src='https://github.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/raw/master/Screenshots/offset.gif'>
 </details>
 
-___
+
 ### Updating myanimelist entry fails  
+<details>
+<summary>[click]</summary>  
+
 Data could be corrupt throw another sync utilities. Please remove it from Mal and re add it. 
+</details>
 
-___
 ### Firefox can't use MAL session
-Revert the option `network.cookie.cookieBehavior` on the page `about:config` back to default [0]
 
-___
-### Cannot open MAL-links from miniMAL on 9anime
+<details>
+<summary>[click]</summary>  
+
+Revert the option `network.cookie.cookieBehavior` on the page `about:config` back to default [0]
+</details>
+
+### Cannot open MAL-links from miniMAL on 9anime  
+<details>
+<summary>[click]</summary>  
+
 Easylist has added a rule for 9anime.is which blocks you from opening MAL-links from miniMAL.
 <details>
 <summary>[Affected button in miniMAL]</summary>
@@ -67,6 +77,7 @@ ___
 <details>
 <summary>[Screenshot]</summary>
 <img src='https://i.imgur.com/o9PZafm.png'>
+</details>
 </details>
 
 ___
