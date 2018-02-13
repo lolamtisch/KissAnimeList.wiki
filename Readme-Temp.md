@@ -1,5 +1,6 @@
 
 [![img](https://img.shields.io/badge/Download-Greasyfork-brightgreen.svg?style=flat-square)](https://greasyfork.org/en/scripts/27564-kissanimelist)
+[![img](https://img.shields.io/badge/Download-OpenUserJS-yellow.svg?style=flat-square)](https://openuserjs.org/scripts/lolamtisch/KissAnimeList)
 [![img](https://img.shields.io/discord/358599430502481920.svg?style=flat-square&logo=discord&label=Chat%20%2F%20Support)](https://discordapp.com/invite/cTH4yaw)
 [![img](https://img.shields.io/github/issues/lolamtisch/KissAnimeList.svg?style=flat-square)](https://github.com/lolamtisch/KissAnimeList/issues)
 <!--![img](https://img.shields.io/github/last-commit/lolamtisch/KissAnimeList.svg?style=flat-square)-->
@@ -24,6 +25,7 @@
 - miniMAL, a frame which can be toggled by a floating button which appears in the lower right of your screen on supported streaming sites (*and on MAL if enabled*)
 - When visiting the MAL-page for an anime/manga, you will in your left sidebar have direct links to the supported sites.
 - You will also have larger thumbnails on MAL, with options to choose your preferred size from a settings-tab in miniMAL.
+- [TODO] links to last opened streaming page
 
 <!--**Showcasing some of the above-mentioned features**-->
 ___  
@@ -42,4 +44,4 @@ ___
 
 
 [![img](https://discordapp.com/api/guilds/358599430502481920/widget.png?style=banner2)](https://discordapp.com/invite/cTH4yaw)-->
-
+[TODO]https://github.com/lolamtisch/KissAnimeList/wiki/Troubleshooting
