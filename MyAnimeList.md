@@ -18,3 +18,10 @@ When you open your animelist it will show you if new episodes have been released
 **Use a Custom Theme?**  
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474419830554627/unknown.png)  
 You can style the `<div class="newEp">` to let it fit in with your custom animelist theme. Just make sure you deactivate the border in miniMAL.
+
+### Episode Prediction
+![img](https://cdn.discordapp.com/attachments/367335377461313536/412934047057313792/unknown.png) 
+> Currently only supports anime  
+
+Tries to predict the number of released episodes and adds it as `[]`.  
+The added countdown uses the jp release times, so it could take some time until it is released on the supported streaming sites.
