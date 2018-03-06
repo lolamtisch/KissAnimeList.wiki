@@ -36,7 +36,7 @@ Data could be corrupt throw another sync utilities. Please remove it from Mal an
 <details>
 <summary>[click]</summary>  
 
-Revert the option `network.cookie.cookieBehavior` on the page `about:config` back to default [0]
+Revert the option `network.cookie.cookieBehavior` and `privacy.firstparty.isolate` on the page `about:config` back to default [0]. Make sure to restart the browser!
 </details>
 
 ### Cannot open MAL-links from miniMAL on 9anime  
