@@ -5,7 +5,7 @@ ___
 ![img](https://raw.githubusercontent.com/Franciscoseipel/Mal-for-Kissanime-Greasymonkey-/master/Screenshots/continue%20watching.png)  
 
 Adds a direct links to the last opened streaming page and the next episode.  
-This is archived throw saving an encode link into the tags of MyAnimeList, so it is not tied to one Device.
+This is archived by saving an encoded link into the tags field of MyAnimeList, so it is not tied to one device.
 
 ## Episode Prediction
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/412934047057313792/unknown.png) 
