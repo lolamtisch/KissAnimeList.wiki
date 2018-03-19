@@ -18,7 +18,7 @@ The added countdown uses the jp release times, so it could take some time until 
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
 > Deactivated by default  
 
-When you open your animelist it will start checking for new episodes on the streaming page that have been added since the last execution. If it founds one the entry will get a red border and you will revice a desktop notification. Watching a new episode will remove the border again.
+When you open your animelist, it will start checking for new episodes on the streaming page that have been added since the last execution. If it founds one the entry will get a red border and you will revice a desktop notification. Watching a new episode will remove the border again.
 
 **Why does it open a new tab in the background sometimes?**  
 Because of some security measures on kissanime/kissmanga you can't get information from this pages without passing the `Please wait 5 seconds` page first.
