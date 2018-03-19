@@ -12,7 +12,7 @@ This is archived by saving an encoded link into the tags field of MyAnimeList, s
 > Only supports anime  
 
 Tries to predict the number of released episodes and adds it as `[]`.  
-The added countdown uses the jp release times, so it could take some time until it is released on the streaming sites.
+The added countdown uses the jp release times listed on MAL, which may be sooner than when they are uploaded to streaming sites.
 
 ## Check episode release
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
