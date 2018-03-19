@@ -12,7 +12,7 @@ This is archived throw saving an encode link into the tags of MyAnimeList, so it
 > Only supports anime  
 
 Tries to predict the number of released episodes and adds it as `[]`.  
-The added countdown uses the jp release times, so it could take some time until it is released on the supported streaming sites.
+The added countdown uses the jp release times, so it could take some time until it is released on the streaming sites.
 
 ## Check episode release
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474840750063617/unknown.png)  
