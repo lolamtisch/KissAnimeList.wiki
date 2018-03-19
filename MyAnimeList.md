@@ -20,6 +20,9 @@ The added countdown uses the jp release times, so it could take some time until 
 
 When you open your animelist it will show you if new episodes have been released since last time. When a new episode gets released the anime will recieve a red border and notify you and the notification will stay until it is clicked.
 
+**Why does it open a new tab in the background sometimes?**  
+Because of some security measures on kissanime/kissmanga you can't get information from this pages without passing the `Please wait 5 seconds` page first.
+
 **Use a Custom Theme?**  
 ![img](https://cdn.discordapp.com/attachments/367335377461313536/385474419830554627/unknown.png)  
 You can style the `<div class="newEp">` to let it fit in with your custom animelist theme. Just make sure you deactivate the border in miniMAL.
