@@ -1,10 +1,10 @@
 <table>
 </tr>
 <tr><td>Page</td>        <td>Done</td> <td>Total</td></tr>
-<tr><td>Kissanime</td>   <td>6429</td> <td>~7500</td></tr>
-<tr><td>Kissmanga</td>   <td>3163</td> <td>~12500</td></tr>
+<tr><td>Kissanime</td>   <td>99%</td> <td>~7500</td></tr>
+<tr><td>Kissmanga</td>   <td>5243</td> <td>~12500</td></tr>
 <tr><td>Masterani</td>   <td>99%</td>  <td>~2500</td></tr>
 <tr><td>9anime</td>      <td>99%</td>  <td>~7500</td></tr>
 <tr><td>Crunchyroll</td> <td>99%</td>  <td>~1000</td></tr>
-<tr><td>Gogoanime</td>   <td>444</td>  <td>~4000</td></tr>
-</table>(01.01.2018)
+<tr><td>Gogoanime</td>   <td>857</td>  <td>~4000</td></tr>
+</table>(11.06.2018)
